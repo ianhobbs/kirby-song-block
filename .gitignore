@@ -16,3 +16,4 @@ id_rsa*
 site/accounts/
 *.license
 .license
+revert-to-bac096d.sh
