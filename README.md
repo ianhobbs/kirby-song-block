@@ -1,3 +1,6 @@
+![Kirby 5](https://img.shields.io/badge/Kirby-5-black)
+![License MIT](https://img.shields.io/badge/license-MIT-green)
+
 # Song Block for Kirby CMS
 
 A song block for [Kirby](https://getkirby.com): an audio player with a poster image, title, subtitle, rich-text description and colours — with a live preview in the Panel.
